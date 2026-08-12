@@ -1,0 +1,6 @@
+{
+  "name": "HH Goa 2026 Builder ID Card",
+  "description": "Create and download your official HH Goa 2026 Builder ID Card with custom themes, photo auto-framing, and #FrameInGoa X sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
